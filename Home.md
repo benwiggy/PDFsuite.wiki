@@ -8,4 +8,6 @@ The next plan is to merge this project with something I've already done: My _psw
 
 Future plans include one 'unified' _pdfutil_ command line utility for MacOS and better error checking to cover any eventuality. But the quadruple pillars of PDF modification: from the print queue, from the PDF button of the print menu, from Finder's Quick Actions, and from the Terminal -- these remain the goals of the project.
 
+One slight obstacle is the planned obsolescence of python 2. It will no longer be shipped with MacOS 10.16 (September 2020), meaning that users will have to install python 3 and PyObjC for the scripts and actions to function. (The scripts will have to be updated for compatibility with python 3.)
+
 If there's anything particular you'd like to see, let me know.
